@@ -1,0 +1,16 @@
+[Icon Theme]
+Name=Adwair-dark
+Comment=Dark app icons for Adwair. Inherits the base theme.
+Inherits=Adwair
+Example=folder
+FollowsColorScheme=true
+KDE-Extensions=.svg
+
+Directories=apps/scalable
+
+[apps/scalable]
+Size=64
+Context=Applications
+Type=Scalable
+MinSize=16
+MaxSize=512

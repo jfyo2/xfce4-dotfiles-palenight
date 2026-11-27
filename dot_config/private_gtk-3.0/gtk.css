@@ -1,0 +1,20 @@
+/* Battery plugin */
+#xfce4-power-manager-plugin image {
+    -gtk-icon-size: 8px;
+}
+
+/* Volume plugin */
+#pulseaudio-button image,
+#xfce4-mixer-plugin image {
+    -gtk-icon-size: 8px;
+}
+
+/* Show Desktop plugin */
+#showdesktop-button image {
+    -gtk-icon-size: 8px;
+}
+
+/* Whisker Menu */
+#whiskermenu-button image {
+    -gtk-icon-size: 8px;
+}
