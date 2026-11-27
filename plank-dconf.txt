@@ -1,0 +1,8 @@
+[docks/dock1]
+current-workspace-only=false
+dock-items=['xfce4-terminal.dockitem', 'firefox.dockitem', 'thunar.dockitem', 'org.x.editor.dockitem']
+lock-items=false
+pinned-only=false
+pressure-reveal=false
+theme='DeepOcean-B'
+zoom-enabled=false

@@ -1,0 +1,4 @@
+.config/xfce4/xfconf/xfce-perchannel-xml/displays.xml
+.config/xfce4/desktop/
+.config/xfce4/xfce4-session/
+.config/xfce4/panel/*-cache*
